@@ -1,0 +1,26 @@
+body {
+    background-color: rgba(0, 0, 0, 0.781);
+    
+}
+
+#mycheckbox {
+    width: 30px;
+    height: 30px;
+    appearance: none;
+    border: 2px solid rgb(52, 193, 248);
+    border-radius: 4px;
+    cursor: pointer;
+    
+}
+#mycheckbox:checked {
+    background-size: 120%;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23ffac11' stroke-width='2' d='M6 10l3 3 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.bg {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
